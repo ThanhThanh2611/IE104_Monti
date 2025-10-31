@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monti – Luxury Watches</title>
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="top-left" id="openMenu">
+      <div class="burger">
+        <span></span><span></span><span></span>
+      </div>
+      <span class="menu-label">MENU</span>
+    </div>
+    <div class="top-center">monti</div>
+    <div class="top-right">
+      <i class="bi bi-watch"></i>
+      <i class="bi bi-search"></i>
+    </div>
+  </header>
+
+  <!-- OVERLAY + PANEL -->
+  <div class="menu-overlay" id="menuOverlay"></div>
+  <aside class="menu-panel" id="menuPanel">
+    <div class="panel-top">
+      <button class="close-btn" id="closeMenu" aria-label="Close main menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+          <path d="m4.889 11.504-.393-.393L7.606 8l-3.11-3.111.393-.393 3.11 3.11 3.112-3.11.393.393L8.394 8l3.11 3.111-.393.393L8 8.394z"></path>
+        </svg>
+      </button>
+      <div style="font-weight:600; ">monti</div>
+      <div style="font-size:12px; text-transform:uppercase; letter-spacing:1px; cursor:pointer;">EN ▾</div>
+    </div>
+    <div class="menu-back">
+      <a href="#">Home</a>
+    </div>
+    <ul class="menu-list">
+      <li class="menu-item"><span>Brand</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" fill="none">
+          <path d="M14.167 16.423 9.744 12l4.423-4.423.59.59L10.923 12l3.834 3.833z" fill="#000" opacity=".3"></path>
+        </svg>
+      </li>
+      <li class="menu-item"><span>Service</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" fill="none">
+          <path d="M14.167 16.423 9.744 12l4.423-4.423.59.59L10.923 12l3.834 3.833z" fill="#000" opacity=".3"></path>
+        </svg>
+      </li>
+      <li class="menu-item"><span>Points of Sale</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" fill="none">
+          <path d="M14.167 16.423 9.744 12l4.423-4.423.59.59L10.923 12l3.834 3.833z" fill="#000" opacity=".3"></path>
+        </svg>
+      </li>
+      <li class="menu-item"><span>Careers</span></li>
+    </ul>
+  </aside>
+
+  <!-- VIDEO CAROUSEL -->
+  <div id="luxuryCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="7000">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#luxuryCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#luxuryCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#luxuryCarousel" data-bs-slide-to="2"></button>
+      <button type="button" data-bs-target="#luxuryCarousel" data-bs-slide-to="3"></button>
+      <button type="button" data-bs-target="#luxuryCarousel" data-bs-slide-to="4"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <!-- ROLEX -->
+      <div class="carousel-item active">
+        <video autoplay loop muted playsinline>
+          <source src="video/rolex.mp4" type="video/mp4">
+        </video>
+        <div class="carousel-caption">
+          <h5>Rolex – The Crown of Time</h5>
+          <p>Precision, durability, and legacy — delivered safely worldwide.</p>
+        </div>
+      </div>
+
+      <!-- PATEK PHILIPPE -->
+      <div class="carousel-item">
+        <video autoplay loop muted playsinline>
+          <source src="video/patek.mp4" type="video/mp4">
+        </video>
+        <div class="carousel-caption">
+          <h5>Patek Philippe – Generations of Excellence</h5>
+          <p>Explore the craftsmanship that defines true luxury and timeless beauty.</p>
+        </div>
+      </div>
+
+      <!-- OMEGA -->
+      <div class="carousel-item">
+        <video autoplay loop muted playsinline>
+          <source src="video/omega.mp4" type="video/mp4">
+        </video>
+        <div class="carousel-caption">
+          <h5>Omega – Adventure and Precision</h5>
+          <p>Designed for pioneers of air, sea, and space.</p>
+        </div>
+      </div>
+
+      <!-- AUDEMARS PIGUET -->
+      <div class="carousel-item">
+        <video autoplay loop muted playsinline>
+          <source src="video/audemars.mp4" type="video/mp4">
+        </video>
+        <div class="carousel-caption">
+          <h5>Audemars Piguet – The Spirit of Innovation</h5>
+          <p>Experience the bold design and technical mastery behind the Royal Oak and Code 11.59 collections.</p>
+        </div>
+      </div>
+
+      <!-- VACHERON CONSTANTIN -->
+      <div class="carousel-item">
+        <video autoplay loop muted playsinline>
+          <source src="video/vacheron.mp4" type="video/mp4">
+        </video>
+        <div class="carousel-caption">
+          <h5>Vacheron Constantin – Tradition of Excellence</h5>
+          <p>Discover centuries of artistry and precision embodied in each handcrafted timepiece.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#luxuryCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#luxuryCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- ===== SECTION: BRANDS MARQUEE ===== -->
+  <section class="brands-section">
+    <h2 class="brands-title">Our Luxury Partners</h2>
+    <div class="brands-container">
+      <!-- Brand 1 -->
+      <div class="brand-item">
+        <img src="Image/rolex.png" alt="Rolex" class="brand-logo">
+      </div>
+      <!-- Brand 2 -->
+      <div class="brand-item">
+        <img src="Image/patek.png" alt="Patek Philippe" class="brand-logo">
+      </div>
+      <!-- Brand 3 -->
+      <div class="brand-item">
+        <img src="Image/omega.png" alt="Omega" class="brand-logo">
+      </div>
+      <!-- Brand 4 -->
+      <div class="brand-item">
+        <img src="Image/audemars.png" alt="Audemars Piguet" class="brand-logo">
+      </div>
+      <!-- Brand 5 -->
+      <div class="brand-item">
+        <img src="Image/vacheron.png" alt="Vacheron Constantin" class="brand-logo">
+      </div>
+      <!-- Duplicate for seamless loop -->
+      <div class="brand-item">
+        <img src="Image/rolex.png" alt="Rolex" class="brand-logo">
+      </div>
+      <div class="brand-item">
+        <img src="Image/patek.png" alt="Patek Philippe" class="brand-logo">
+      </div>
+      <div class="brand-item">
+        <img src="Image/omega.png" alt="Omega" class="brand-logo">
+      </div>
+      <div class="brand-item">
+        <img src="Image/audemars.png" alt="Audemars Piguet" class="brand-logo">
+      </div>
+      <div class="brand-item">
+        <img src="Image/vacheron.png" alt="Vacheron Constantin" class="brand-logo">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION: HOTTEST ITEMS ===== -->
+  <section class="hottest-section">
+    <h2 class="section-title">Hottest Items</h2>
+    <div class="hottest-container">
+      <div class="hottest-grid">
+        <!-- Item 1 -->
+        <div class="hottest-item">
+          <div class="watch-image">
+            <img src="Image/rolex-watch.png" alt="Rolex Submariner">
+          </div>
+          <div class="watch-overlay">
+            <div class="watch-brand">Rolex</div>
+            <div class="watch-model">Submariner Date</div>
+            <div class="watch-price">$9,500</div>
+            <div class="watch-features">
+              <span class="feature-tag">Automatic</span>
+              <span class="feature-tag">Waterproof</span>
+              <span class="feature-tag">Ceramic</span>
+            </div>
+            <button class="watch-cta">View Details</button>
+          </div>
+        </div>
+        
+        <!-- Item 2 -->
+        <div class="hottest-item">
+          <div class="watch-image">
+            <img src="Image/patek-watch.png" alt="Patek Philippe Nautilus">
+          </div>
+          <div class="watch-overlay">
+            <div class="watch-brand">Patek Philippe</div>
+            <div class="watch-model">Nautilus 5711</div>
+            <div class="watch-price">$35,000</div>
+            <div class="watch-features">
+              <span class="feature-tag">Automatic</span>
+              <span class="feature-tag">Stainless Steel</span>
+              <span class="feature-tag">Limited</span>
+            </div>
+            <button class="watch-cta">View Details</button>
+          </div>
+        </div>
+        
+        <!-- Item 3 -->
+        <div class="hottest-item">
+          <div class="watch-image">
+            <img src="Image/omega-watch.png" alt="Omega Speedmaster">
+          </div>
+          <div class="watch-overlay">
+            <div class="watch-brand">Omega</div>
+            <div class="watch-model">Speedmaster Moonwatch</div>
+            <div class="watch-price">$6,500</div>
+            <div class="watch-features">
+              <span class="feature-tag">Manual</span>
+              <span class="feature-tag">Chronograph</span>
+              <span class="feature-tag">Moonwatch</span>
+            </div>
+            <button class="watch-cta">View Details</button>
+          </div>
+        </div>
+        
+        <!-- Item 4 -->
+        <div class="hottest-item">
+          <div class="watch-image">
+            <img src="Image/audemars-watch.png" alt="Audemars Piguet Royal Oak">
+          </div>
+          <div class="watch-overlay">
+            <div class="watch-brand">Audemars Piguet</div>
+            <div class="watch-model">Royal Oak 15500</div>
+            <div class="watch-price">$28,000</div>
+            <div class="watch-features">
+              <span class="feature-tag">Automatic</span>
+              <span class="feature-tag">Tapisserie</span>
+              <span class="feature-tag">Iconic</span>
+            </div>
+            <button class="watch-cta">View Details</button>
+          </div>
+        </div>
+        
+        <!-- Item 5 -->
+        <div class="hottest-item">
+          <div class="watch-image">
+            <img src="Image/vacheron-watch.png" alt="Vacheron Constantin Overseas">
+          </div>
+          <div class="watch-overlay">
+            <div class="watch-brand">Vacheron Constantin</div>
+            <div class="watch-model">Overseas Dual Time</div>
+            <div class="watch-price">$32,000</div>
+            <div class="watch-features">
+              <span class="feature-tag">Automatic</span>
+              <span class="feature-tag">Dual Time</span>
+              <span class="feature-tag">Exclusive</span>
+            </div>
+            <button class="watch-cta">View Details</button>
+          </div>
+        </div>
+        
+       <div class="hottest-item">
+        <div class="watch-image">
+          <img src="Image/ap-watch.png" alt="Audemars Piguet Royal Oak">
+        </div>
+        <div class="watch-overlay">
+          <div class="watch-brand">Audemars Piguet</div>
+          <div class="watch-model">Royal Oak "Jumbo"</div>
+          <div class="watch-price">$33,200</div>
+          <div class="watch-features">
+            <span class="feature-tag">Automatic</span>
+            <span class="feature-tag">Octagonal</span>
+            <span class="feature-tag">Genta Design</span>
+          </div>
+          <button class="watch-cta">View Details</button>
+        </div>
+      </div>
+      
+      <div class="hottest-item">
+        <div class="watch-image">
+          <img src="Image/vacheron-watch-1.png" alt="Vacheron Constantin Overseas">
+        </div>
+        <div class="watch-overlay">
+          <div class="watch-brand">Vacheron Constantin</div>
+          <div class="watch-model">Overseas Self-Winding</div>
+          <div class="watch-price">$24,900</div>
+          <div class="watch-features">
+            <span class="feature-tag">Automatic</span>
+            <span class="feature-tag">Luxury Sport</span>
+            <span class="feature-tag">Geneva Seal</span>
+          </div>
+          <button class="watch-cta">View Details</button>
+        </div>
+      </div>
+      
+      <div class="hottest-item">
+        <div class="watch-image">
+          <img src="Image/ap-offshore-watch.png" alt="Audemars Piguet Royal Oak Offshore">
+        </div>
+        <div class="watch-overlay">
+          <div class="watch-brand">Audemars Piguet</div>
+          <div class="watch-model">Royal Oak Offshore</div>
+          <div class="watch-price">$29,500</div>
+          <div class="watch-features">
+            <span class="feature-tag">Automatic</span>
+            <span class="feature-tag">Chronograph</span>
+            <span class="feature-tag">Sporty</span>
+          </div>
+          <button class="watch-cta">View Details</button>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION: DISCOVER MORE ===== -->
+  <section class="discover-section">
+    <div class="discover-container">
+
+      <!-- ITEM 1 -->
+      <div class="discover-item">
+        <div class="discover-img">
+          <img src="Image/watch1.jpg" alt="Luxury craftsmanship">
+          <div class="overlay">
+            <button class="discover-btn">Discover More</button>
+          </div>
+        </div>
+        <div class="discover-text">
+          <p>Mauris non lobortis quam. Nullam vitae justo commodo justo gravida porta maximus euismod lectus. Aenean venenatis libero tortor, sed iaculis lacus dapibus sed.</p>
+        </div>
+      </div>
+
+      <!-- ITEM 2 -->
+      <div class="discover-item reverse">
+        <div class="discover-img">
+          <img src="Image/watch2.jpg" alt="Precision engineering">
+          <div class="overlay">
+            <button class="discover-btn">Discover More</button>
+          </div>
+        </div>
+        <div class="discover-text">
+          <p>Mauris non lobortis quam. Nullam vitae justo commodo justo gravida porta maximus euismod lectus. Aenean venenatis libero tortor, sed iaculis lacus dapibus sed.</p>
+        </div>
+      </div>
+
+      <!-- ITEM 3 -->
+      <div class="discover-item">
+        <div class="discover-img">
+          <img src="Image/watch3.jpg" alt="Timeless heritage">
+          <div class="overlay">
+            <button class="discover-btn">Discover More</button>
+          </div>
+        </div>
+        <div class="discover-text">
+          <p>Mauris non lobortis quam. Nullam vitae justo commodo justo gravida porta maximus euismod lectus. Aenean venenatis libero tortor, sed iaculis lacus dapibus sed.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="services">
+  <div class="brands-title intro">
+    <h2>OUR SERVICES</h2>
+  </div>
+  <div class="service-list">
+    <div class="service-item">
+      <div class="service-image"></div>
+      <p>Vivamus fringilla, enim lobortis faucibus vehicula, velit arcu euismod erat, sed blandit ex ipsum ut lacus.</p>
+      <div class="discover-more">— <strong>Discover more</strong></div>
+    </div>
+    <div class="service-item">
+      <div class="service-image"></div>
+      <p>Vivamus fringilla, enim lobortis faucibus vehicula, velit arcu euismod erat, sed blandit ex ipsum ut lacus.</p>
+      <div class="discover-more">— <strong>Discover more</strong></div>
+    </div>
+    <div class="service-item">
+      <div class="service-image"></div>
+      <p>Vivamus fringilla, enim lobortis faucibus vehicula, velit arcu euismod erat, sed blandit ex ipsum ut lacus.</p>
+      <div class="discover-more">— <strong>Discover more</strong></div>
+    </div>
+    <div class="service-item">
+      <div class="service-image"></div>
+      <p>Vivamus fringilla, enim lobortis faucibus vehicula, velit arcu euismod erat, sed blandit ex ipsum ut lacus.</p>
+      <div class="discover-more">— <strong>Discover more</strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="boutique-section">
+  <div class="boutique-inner">
+    <!-- Hình bên trái -->
+    <div class="boutique-image">
+      <img src="Image/watch-store.png" alt="Boutique" />
+      <div class="boutique-image-caption">
+        Discover our timepieces in person
+      </div>
+    </div>
+
+    <!-- Nội dung bên phải -->
+    <div class="boutique-content">
+      <h2>Find the nearest boutique</h2>
+      <p>
+        Experience a timeless moment in one of our Vacheron Constantin boutiques.
+        Whatever continent you may be on, there are Vacheron Constantin Boutiques
+        to explore our collections in person.
+      </p>
+
+      <!-- thanh dưới -->
+      <div class="boutique-bottom">
+        <div class="boutique-row">
+          <div class="boutique-left">
+            <span class="bullet">▸</span>
+            <span>Our Boutiques</span>
+          </div>
+          <div class="boutique-right">
+            <span class="discover-more">DISCOVER</span>
+            <span class="arrow">‹</span>
+          </div>
+        </div>
+        <div class="boutique-divider"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-section">
+      <h3>About Patek Philippe</h3>
+      <p>Since 1839, Patek Philippe has been crafting exceptional timepieces that transcend generations.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p>Rue du Rhône 41<br>1204 Geneva, Switzerland</p>
+      <p>+41 22 884 20 20</p>
+    </div>
+    <div class="footer-section">
+      <h3>Services</h3>
+      <p><a href="#">After-Sales Service</a></p>
+      <p><a href="#">Authentication</a></p>
+      <p><a href="#">Boutique Appointments</a></p>
+    </div>
+  </footer>
+  <div class="copyright">
+    &copy; 2023 Patek Philippe SA. All rights reserved.
+  </div>
+  <!-- Bootstrap Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+  <!-- Menu JS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+  // Load header và footer
+  const loadComponent = (id, file) => {
+    fetch(file)
+      .then(res => res.text())
+      .then(html => document.getElementById(id).innerHTML = html);
+  };
+
+loadComponent("header-placeholder", "components/header.html");
+loadComponent("footer-placeholder", "components/footer.html");
+
+  // Chờ header load xong để thêm sự kiện menu
+  setTimeout(() => {
+    const menuBtn = document.getElementById("openMenu");
+    const closeBtn = document.getElementById("closeMenu");
+    const overlay = document.getElementById("menuOverlay");
+    const panel = document.getElementById("menuPanel");
+
+    if (menuBtn && closeBtn && overlay && panel) {
+      menuBtn.addEventListener("click", () => {
+        overlay.classList.add("active");
+        panel.classList.add("active");
+      });
+
+      const closeMenu = () => {
+        overlay.classList.remove("active");
+        panel.classList.remove("active");
+      };
+
+      closeBtn.addEventListener("click", closeMenu);
+      overlay.addEventListener("click", closeMenu);
+    }
+  }, 500);
+});
+    const openBtn = document.getElementById('openMenu');
+    const closeBtn = document.getElementById('closeMenu');
+    const overlay = document.getElementById('menuOverlay');
+    const panel = document.getElementById('menuPanel');
+
+    function openMenu() {
+      overlay.classList.add('active');
+      panel.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    
+    function closeMenu() {
+      overlay.classList.remove('active');
+      panel.classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+
+    openBtn.addEventListener('click', openMenu);
+    overlay.addEventListener('click', closeMenu);
+    if (closeBtn) closeBtn.addEventListener('click', closeMenu);
+
+    /* --------- Scroll reveal --------- */
+    const watches = document.querySelectorAll('.watch');
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e => { 
+        if(e.isIntersecting) {
+          e.target.classList.add('is-visible');
+          // Staggered animation for multiple watches
+          if(e.target.classList.contains('watch--gold')) {
+            e.target.style.transitionDelay = '0.1s';
+          } else {
+            e.target.style.transitionDelay = '0.3s';
+          }
+        }
+      });
+    },{threshold:.2});
+    watches.forEach(w=>io.observe(w));
+
+    /* --------- Parallax + motion blur on scroll --------- */
+    let lastY = window.scrollY, v = 0;
+    function onScroll(){
+      const y = window.scrollY;
+      v = (y - lastY); lastY = y;
+
+      // clamp velocity & map to blur (0 -> 2.8px)
+      const blur = Math.min(2.8, Math.max(0, Math.abs(v) * 0.06));
+      watches.forEach(el=>{
+        el.style.setProperty('--blur', blur.toFixed(2)+'px');
+        const speed = el.classList.contains('watch--gold') ? 0.25 : 0.45;
+        const ty = y * speed;               // parallax vertical
+        const tx = Math.sin(y * 0.002)*6;   // slight drift
+        el.style.setProperty('--ty', ty+'px');
+        el.style.setProperty('--tx', tx+'px');
+      });
+      requestAnimationFrame(()=>watches.forEach(el=>el.style.setProperty('--blur','0px'))); // ease blur back
+    }
+    document.addEventListener('scroll', onScroll, {passive:true});
+
+    /* --------- Pointer tilt for a premium "float" effect --------- */
+    const stage = document.querySelector('.stage');
+    stage.addEventListener('pointermove', (e)=>{
+      const r = stage.getBoundingClientRect();
+      const cx = e.clientX - (r.left + r.width/2);
+      const cy = e.clientY - (r.top + r.height/2);
+      const rx = (cy / (r.height/2)) * -6;  // rotateX
+      const ry = (cx / (r.width/2)) * 6;    // rotateY
+      watches.forEach(el=>{
+        el.style.setProperty('--rx', rx.toFixed(2)+'deg');
+        el.style.setProperty('--ry', ry.toFixed(2)+'deg');
+      });
+    });
+    stage.addEventListener('pointerleave', ()=>{
+      watches.forEach(el=>{
+        el.style.setProperty('--rx','0deg');
+        el.style.setProperty('--ry','0deg');
+      });
+    });
+
+    /* --------- Watch click effect --------- */
+    watches.forEach(watch => {
+      watch.addEventListener('click', function() {
+        this.style.transform = 'scale(1.05)';
+        setTimeout(() => {
+          this.style.transform = '';
+        }, 300);
+      });
+    });
+
+    /* --------- Hottest items animation --------- */
+    const hottestItems = document.querySelectorAll('.hottest-item');
+    const itemObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    hottestItems.forEach(item => {
+      item.style.opacity = '0';
+      item.style.transform = 'translateY(20px)';
+      item.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+      itemObserver.observe(item);
+    });
+
+    
+  </script>
+</body>
+</html>
